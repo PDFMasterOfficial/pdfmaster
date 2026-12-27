@@ -5,7 +5,8 @@ const path = require("path");
 require("dotenv").config();
 
 const { createClient } = require("@supabase/supabase-js");
-
+console.log("URL received:", !!process.env.SUPABASE_URL);
+console.log("SECRET received:", !!process.env.SUPABASE_SERVICE_ROLE_KEY);
 const supabaseAdmin = createClient(
   process.env.SUPABASE_URL,
   process.env.SUPABASE_SERVICE_ROLE_KEY,
